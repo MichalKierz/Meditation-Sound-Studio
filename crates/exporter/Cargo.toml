@@ -1,0 +1,13 @@
+[package]
+name = "exporter"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+audio-core = { path = "../audio-core" }
+mp3lame-encoder = "0.2.3"
+serde.workspace = true
+session-schema = { path = "../session-schema" }
+thiserror.workspace = true

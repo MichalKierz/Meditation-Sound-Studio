@@ -1,0 +1,122 @@
+[
+  {
+    "id": "default",
+    "name": "Default",
+    "description": "Balanced starting point for imported audio loops.",
+    "accent_hex": "#7b776f",
+    "settings": {
+      "preset_id": "default",
+      "source": null,
+      "loop_settings": {
+        "enabled": true,
+        "crossfade_ms": 80
+      },
+      "playback_rate": 1.0,
+      "volume_trim_db": -16.0,
+      "stereo_width": 40.0,
+      "pan": 0.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 4.0,
+        "depth": 12.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "whisper-center",
+    "name": "Whisper Center",
+    "description": "Centered low-key loop for whispered affirmations and hidden speech.",
+    "accent_hex": "#6b7280",
+    "settings": {
+      "preset_id": "whisper-center",
+      "source": null,
+      "loop_settings": {
+        "enabled": true,
+        "crossfade_ms": 80
+      },
+      "playback_rate": 1.0,
+      "volume_trim_db": -16.0,
+      "stereo_width": 10.0,
+      "pan": 0.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 6.0,
+        "depth": 18.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "masked-wide",
+    "name": "Masked Wide",
+    "description": "Wider loop bed for speech textures or hidden ambience layers.",
+    "accent_hex": "#4f6d62",
+    "settings": {
+      "preset_id": "masked-wide",
+      "source": null,
+      "loop_settings": {
+        "enabled": true,
+        "crossfade_ms": 80
+      },
+      "playback_rate": 1.0,
+      "volume_trim_db": -12.0,
+      "stereo_width": 72.0,
+      "pan": 0.0,
+      "wobble": {
+        "enabled": true,
+        "rate_hz": 4.0,
+        "depth": 22.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "slow-mantra",
+    "name": "Slow Mantra",
+    "description": "Slower looping bed with active wobble for mantra-like repetition.",
+    "accent_hex": "#7c3aed",
+    "settings": {
+      "preset_id": "slow-mantra",
+      "source": null,
+      "loop_settings": {
+        "enabled": true,
+        "crossfade_ms": 80
+      },
+      "playback_rate": 0.92,
+      "volume_trim_db": -14.0,
+      "stereo_width": 44.0,
+      "pan": 0.0,
+      "wobble": {
+        "enabled": true,
+        "rate_hz": 6.0,
+        "depth": 30.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "hidden-anchor",
+    "name": "Hidden Anchor",
+    "description": "Subtle loop with light panning and low level for hidden cues.",
+    "accent_hex": "#0f766e",
+    "settings": {
+      "preset_id": "hidden-anchor",
+      "source": null,
+      "loop_settings": {
+        "enabled": true,
+        "crossfade_ms": 80
+      },
+      "playback_rate": 1.0,
+      "volume_trim_db": -20.0,
+      "stereo_width": 52.0,
+      "pan": -8.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 6.0,
+        "depth": 16.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  }
+]

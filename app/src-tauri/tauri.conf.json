@@ -1,0 +1,65 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Meditation Sound Studio",
+  "mainBinaryName": "meditation-sound-studio",
+  "version": "1.0.0",
+  "identifier": "com.meditation.soundstudio",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:5173",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Meditation Sound Studio",
+        "width": 1560,
+        "height": 980,
+        "minWidth": 1280,
+        "minHeight": 820,
+        "center": true,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "publisher": "Meditation Sound Studio",
+    "category": "Music",
+    "shortDescription": "Desktop app for layered meditation sessions with noise, binaural beats, audio loops, and export.",
+    "longDescription": "Meditation Sound Studio is a desktop studio for building layered meditation sessions from procedural noise, binaural beats, and imported audio loops.",
+    "copyright": "Copyright (c) 2026 Meditation Sound Studio",
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "allowDowngrades": false,
+      "webviewInstallMode": {
+        "type": "embedBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installerIcon": "icons/icon.ico",
+        "installMode": "currentUser",
+        "languages": [
+          "English"
+        ],
+        "displayLanguageSelector": false,
+        "compression": "lzma",
+        "startMenuFolder": "Meditation Sound Studio"
+      }
+    }
+  }
+}

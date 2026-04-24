@@ -1,0 +1,12 @@
+[package]
+name = "audio-io"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+session-schema = { path = "../session-schema" }
+serde.workspace = true
+symphonia = { version = "0.5.5", features = ["all"] }
+thiserror.workspace = true

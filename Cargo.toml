@@ -1,0 +1,29 @@
+[workspace]
+# Backend audio crates stay in the root workspace so they can be tested
+# without resolving GUI-only dependencies from the Tauri desktop shell.
+members = [
+    "crates/audio-core",
+    "crates/audio-io",
+    "crates/audio-preview",
+    "crates/exporter",
+    "crates/session-schema",
+]
+exclude = ["app/src-tauri"]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+rust-version = "1.85"
+version = "0.1.0"
+license = "Proprietary"
+
+[workspace.dependencies]
+anyhow = "1.0"
+log = "0.4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "2.10.3" }
+tauri-build = { version = "2.5.6" }
+tauri-plugin-log = "2"
+thiserror = "1.0"
+uuid = { version = "1.10", features = ["serde", "v4"] }

@@ -1,0 +1,46 @@
+:root {
+  font-family: "Aptos", "Segoe UI Variable Text", "Bahnschrift", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #24312d;
+  background: #efe8dd;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  height: 100%;
+  overflow: hidden;
+}
+
+body,
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+  height: 100%;
+  overflow: hidden;
+}

@@ -1,0 +1,59 @@
+[workspace]
+# The desktop shell keeps its own tiny workspace so backend crates can run
+# cargo metadata / cargo test without resolving Tauri at the root level.
+members = ["."]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+rust-version = "1.85"
+version = "1.0.0"
+license = "Proprietary"
+
+[workspace.dependencies]
+log = "0.4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "2.10.3" }
+tauri-build = { version = "2.5.6" }
+tauri-plugin-log = "2"
+
+[package]
+name = "meditation-sound-studio"
+version.workspace = true
+description = "Meditation Sound Studio desktop shell"
+authors = ["Codex"]
+license.workspace = true
+repository = ""
+edition.workspace = true
+rust-version.workspace = true
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+name = "meditation_sound_studio_runtime"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build.workspace = true
+
+[dependencies]
+audio-core = { path = "../../crates/audio-core" }
+audio-io = { path = "../../crates/audio-io" }
+audio-preview = { path = "../../crates/audio-preview" }
+exporter = { path = "../../crates/exporter" }
+log.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+session-schema = { path = "../../crates/session-schema" }
+tauri.workspace = true
+tauri-plugin-dialog = "2"
+tauri-plugin-log.workspace = true
+windows = { version = "0.61", features = ["Win32_Foundation", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+opt-level = 3
+panic = "abort"
+strip = "symbols"

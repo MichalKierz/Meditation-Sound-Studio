@@ -1,0 +1,172 @@
+[
+  {
+    "id": "delta_sws",
+    "name": "Delta SWS",
+    "description": "Slow delta profile for deep sleep and long overnight sessions.",
+    "accent_hex": "#334155",
+    "settings": {
+      "preset_id": "delta_sws",
+      "carrier_frequency_hz": 100.0,
+      "beat_frequency_hz": 2.0,
+      "isochronic_depth": 10.0,
+      "harmonics_amount": 40.0,
+      "stereo_spread": 92.0,
+      "phase_offset_degrees": 18.0,
+      "drift_rate_hz": 0.2,
+      "drift_depth": 18.0
+    }
+  },
+  {
+    "id": "theta_hypno",
+    "name": "Theta Hypnagogia",
+    "description": "Classic theta preset for meditation, hypnagogia and gateway-style sessions.",
+    "accent_hex": "#6d28d9",
+    "settings": {
+      "preset_id": "theta_hypno",
+      "carrier_frequency_hz": 200.0,
+      "beat_frequency_hz": 4.0,
+      "isochronic_depth": 25.0,
+      "harmonics_amount": 20.0,
+      "stereo_spread": 100.0,
+      "phase_offset_degrees": 36.0,
+      "drift_rate_hz": 0.35,
+      "drift_depth": 16.0
+    }
+  },
+  {
+    "id": "schumann",
+    "name": "Schumann 7.83",
+    "description": "Balanced preset for relaxation and longer background sessions.",
+    "accent_hex": "#b45309",
+    "settings": {
+      "preset_id": "schumann",
+      "carrier_frequency_hz": 144.0,
+      "beat_frequency_hz": 7.83,
+      "isochronic_depth": 20.0,
+      "harmonics_amount": 30.0,
+      "stereo_spread": 88.0,
+      "phase_offset_degrees": 28.0,
+      "drift_rate_hz": 0.45,
+      "drift_depth": 12.0
+    }
+  },
+  {
+    "id": "alpha_apf",
+    "name": "Alpha Reset",
+    "description": "Gentle alpha preset for calm work, journaling and reset sessions.",
+    "accent_hex": "#2563eb",
+    "settings": {
+      "preset_id": "alpha_apf",
+      "carrier_frequency_hz": 250.0,
+      "beat_frequency_hz": 10.0,
+      "isochronic_depth": 40.0,
+      "harmonics_amount": 15.0,
+      "stereo_spread": 82.0,
+      "phase_offset_degrees": 22.0,
+      "drift_rate_hz": 0.6,
+      "drift_depth": 10.0
+    }
+  },
+  {
+    "id": "gamma_bind",
+    "name": "Gamma Edge",
+    "description": "More intense preset for focus and cognitive work.",
+    "accent_hex": "#ea580c",
+    "settings": {
+      "preset_id": "gamma_bind",
+      "carrier_frequency_hz": 440.0,
+      "beat_frequency_hz": 40.0,
+      "isochronic_depth": 80.0,
+      "harmonics_amount": 0.0,
+      "stereo_spread": 64.0,
+      "phase_offset_degrees": 8.0,
+      "drift_rate_hz": 1.2,
+      "drift_depth": 6.0
+    }
+  },
+  {
+    "id": "delta_drift",
+    "name": "Delta Drift",
+    "description": "Ultra-slow night preset for long sleep sessions and quiet recovery.",
+    "accent_hex": "#1f2937",
+    "settings": {
+      "preset_id": "delta_drift",
+      "carrier_frequency_hz": 90.0,
+      "beat_frequency_hz": 1.2,
+      "isochronic_depth": 6.0,
+      "harmonics_amount": 34.0,
+      "stereo_spread": 96.0,
+      "phase_offset_degrees": 24.0,
+      "drift_rate_hz": 0.15,
+      "drift_depth": 20.0
+    }
+  },
+  {
+    "id": "theta_gateway",
+    "name": "Theta Gateway",
+    "description": "Lower-theta preset for meditative entry and hypnagogic drift.",
+    "accent_hex": "#7c3aed",
+    "settings": {
+      "preset_id": "theta_gateway",
+      "carrier_frequency_hz": 180.0,
+      "beat_frequency_hz": 5.5,
+      "isochronic_depth": 28.0,
+      "harmonics_amount": 26.0,
+      "stereo_spread": 100.0,
+      "phase_offset_degrees": 42.0,
+      "drift_rate_hz": 0.4,
+      "drift_depth": 14.0
+    }
+  },
+  {
+    "id": "alpha_bloom",
+    "name": "Alpha Bloom",
+    "description": "Lighter alpha preset for relaxed daytime focus and reading.",
+    "accent_hex": "#0891b2",
+    "settings": {
+      "preset_id": "alpha_bloom",
+      "carrier_frequency_hz": 220.0,
+      "beat_frequency_hz": 8.5,
+      "isochronic_depth": 32.0,
+      "harmonics_amount": 18.0,
+      "stereo_spread": 76.0,
+      "phase_offset_degrees": 14.0,
+      "drift_rate_hz": 0.75,
+      "drift_depth": 8.0
+    }
+  },
+  {
+    "id": "beta_clarity",
+    "name": "Beta Clarity",
+    "description": "Mid-beta preset for structured work blocks and alert concentration.",
+    "accent_hex": "#2563eb",
+    "settings": {
+      "preset_id": "beta_clarity",
+      "carrier_frequency_hz": 320.0,
+      "beat_frequency_hz": 18.0,
+      "isochronic_depth": 36.0,
+      "harmonics_amount": 12.0,
+      "stereo_spread": 72.0,
+      "phase_offset_degrees": 10.0,
+      "drift_rate_hz": 0.9,
+      "drift_depth": 7.0
+    }
+  },
+  {
+    "id": "gamma_spark",
+    "name": "Gamma Spark",
+    "description": "Brighter gamma preset for short intense review sessions.",
+    "accent_hex": "#f97316",
+    "settings": {
+      "preset_id": "gamma_spark",
+      "carrier_frequency_hz": 520.0,
+      "beat_frequency_hz": 32.0,
+      "isochronic_depth": 70.0,
+      "harmonics_amount": 8.0,
+      "stereo_spread": 60.0,
+      "phase_offset_degrees": 6.0,
+      "drift_rate_hz": 1.1,
+      "drift_depth": 5.0
+    }
+  }
+]

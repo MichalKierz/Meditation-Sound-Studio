@@ -1,0 +1,272 @@
+[
+  {
+    "id": "black",
+    "name": "Black Noise",
+    "description": "Ultra-dark sub-heavy sleep texture with minimal high-frequency air.",
+    "accent_hex": "#111827",
+    "settings": {
+      "preset_id": "black",
+      "alpha": 2.0,
+      "tilt": 0.28,
+      "low_cut_hz": 0,
+      "high_cut_hz": 180,
+      "stereo_width": 16.0,
+      "movement_amount": 4.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 1.2,
+        "depth": 10.0,
+        "phase_offset_degrees": 180.0
+      },
+      "brainwave": {
+        "enabled": false,
+        "rate_hz": 1.2,
+        "depth": 0.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "red",
+    "name": "Red Noise",
+    "description": "Very dark low-leaning room tone that stays above black noise.",
+    "accent_hex": "#7f1d1d",
+    "settings": {
+      "preset_id": "red",
+      "alpha": 1.85,
+      "tilt": 0.18,
+      "low_cut_hz": 0,
+      "high_cut_hz": 720,
+      "stereo_width": 28.0,
+      "movement_amount": 8.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 2.4,
+        "depth": 10.0,
+        "phase_offset_degrees": 180.0
+      },
+      "brainwave": {
+        "enabled": false,
+        "rate_hz": 2.4,
+        "depth": 0.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "brown",
+    "name": "Brown Noise",
+    "description": "Deep balanced low-end bed for sleep, meditation and long sessions.",
+    "accent_hex": "#8b5e3c",
+    "settings": {
+      "preset_id": "brown",
+      "alpha": 1.55,
+      "tilt": 0.08,
+      "low_cut_hz": 10,
+      "high_cut_hz": 2500,
+      "stereo_width": 48.0,
+      "movement_amount": 14.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 3.4,
+        "depth": 12.0,
+        "phase_offset_degrees": 180.0
+      },
+      "brainwave": {
+        "enabled": false,
+        "rate_hz": 4.0,
+        "depth": 0.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "pink",
+    "name": "Pink Noise",
+    "description": "Balanced full-spectrum bed for long listening and masking.",
+    "accent_hex": "#d56f9d",
+    "settings": {
+      "preset_id": "pink",
+      "alpha": 0.85,
+      "tilt": 0.02,
+      "low_cut_hz": 16,
+      "high_cut_hz": 9500,
+      "stereo_width": 70.0,
+      "movement_amount": 10.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 5.0,
+        "depth": 14.0,
+        "phase_offset_degrees": 180.0
+      },
+      "brainwave": {
+        "enabled": false,
+        "rate_hz": 5.0,
+        "depth": 0.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "white",
+    "name": "White Noise",
+    "description": "Flat bright masking noise with the widest full-range spectrum.",
+    "accent_hex": "#d6d3d1",
+    "settings": {
+      "preset_id": "white",
+      "alpha": 0.0,
+      "tilt": 0.0,
+      "low_cut_hz": 0,
+      "high_cut_hz": 24000,
+      "stereo_width": 78.0,
+      "movement_amount": 6.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 6.0,
+        "depth": 12.0,
+        "phase_offset_degrees": 180.0
+      },
+      "brainwave": {
+        "enabled": false,
+        "rate_hz": 6.0,
+        "depth": 0.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "grey",
+    "name": "Grey Noise",
+    "description": "Softened white profile with a gentler top end for softer masking.",
+    "accent_hex": "#6b7280",
+    "settings": {
+      "preset_id": "grey",
+      "alpha": -0.15,
+      "tilt": -0.02,
+      "low_cut_hz": 120,
+      "high_cut_hz": 9000,
+      "stereo_width": 68.0,
+      "movement_amount": 8.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 4.4,
+        "depth": 12.0,
+        "phase_offset_degrees": 180.0
+      },
+      "brainwave": {
+        "enabled": false,
+        "rate_hz": 4.4,
+        "depth": 0.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "green",
+    "name": "Green Noise",
+    "description": "Mid-focused masking profile tuned for work, focus and speech coverage.",
+    "accent_hex": "#166534",
+    "settings": {
+      "preset_id": "green",
+      "alpha": -0.35,
+      "tilt": -0.06,
+      "low_cut_hz": 320,
+      "high_cut_hz": 5200,
+      "stereo_width": 62.0,
+      "movement_amount": 12.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 5.2,
+        "depth": 10.0,
+        "phase_offset_degrees": 180.0
+      },
+      "brainwave": {
+        "enabled": false,
+        "rate_hz": 5.2,
+        "depth": 0.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "blue",
+    "name": "Blue Noise",
+    "description": "Sharper high-energy texture for bright masking without extra bass.",
+    "accent_hex": "#2563eb",
+    "settings": {
+      "preset_id": "blue",
+      "alpha": -0.9,
+      "tilt": -0.12,
+      "low_cut_hz": 900,
+      "high_cut_hz": 17000,
+      "stereo_width": 84.0,
+      "movement_amount": 5.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 8.0,
+        "depth": 10.0,
+        "phase_offset_degrees": 180.0
+      },
+      "brainwave": {
+        "enabled": false,
+        "rate_hz": 8.0,
+        "depth": 0.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "violet",
+    "name": "Violet Noise",
+    "description": "Highest-energy hiss profile with an airy upper spectrum.",
+    "accent_hex": "#6d28d9",
+    "settings": {
+      "preset_id": "violet",
+      "alpha": -1.65,
+      "tilt": -0.18,
+      "low_cut_hz": 1800,
+      "high_cut_hz": 24000,
+      "stereo_width": 92.0,
+      "movement_amount": 3.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 10.0,
+        "depth": 8.0,
+        "phase_offset_degrees": 180.0
+      },
+      "brainwave": {
+        "enabled": false,
+        "rate_hz": 10.0,
+        "depth": 0.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  },
+  {
+    "id": "velvet",
+    "name": "Velvet Noise",
+    "description": "Soft textured layer sitting between pink and brown for gentle stacking.",
+    "accent_hex": "#8b1e5a",
+    "settings": {
+      "preset_id": "velvet",
+      "alpha": 0.45,
+      "tilt": 0.16,
+      "low_cut_hz": 28,
+      "high_cut_hz": 4200,
+      "stereo_width": 54.0,
+      "movement_amount": 16.0,
+      "wobble": {
+        "enabled": false,
+        "rate_hz": 4.8,
+        "depth": 12.0,
+        "phase_offset_degrees": 180.0
+      },
+      "brainwave": {
+        "enabled": false,
+        "rate_hz": 4.8,
+        "depth": 0.0,
+        "phase_offset_degrees": 180.0
+      }
+    }
+  }
+]
